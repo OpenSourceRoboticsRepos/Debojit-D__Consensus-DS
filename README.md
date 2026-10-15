@@ -1,7 +1,11 @@
 # Consensus Driven Dynamical Systems Control for Dual-Arm Handover
 
-Code for our IEEE ICRA 2026 paper by Debojit Das, Siddhi Jain, Rajesh Kumar
-and Harish J. Palanthandalam-Madapusi.
+Code for our IEEE ICRA 2026 paper by [Debojit Das](https://www.debojit.in/)<sup>1</sup>,
+[Siddhi Jain](https://www.linkedin.com/in/siddhijain2109?originalSubdomain=in)<sup>2</sup>, [Rajesh Kumar](https://www.linkedin.com/in/rajesh-kumar-7a4329109/)<sup>2</sup>
+and [Harish J. Palanthandalam-Madapusi](https://harish.people.iitgn.ac.in/)<sup>1</sup>.
+
+<sup>1</sup> [IITGN Robotics Laboratory](https://research.iitgn.ac.in/robotics/), Indian Institute of Technology Gandhinagar<br>
+<sup>2</sup> [Addverb Technologies Limited](https://addverb.ai/)
 
 - **Paper:** 2026 IEEE International Conference on Robotics and Automation (ICRA),
   pp. 5829–5836. DOI: [10.1109/ICRA57385.2026.11696649](https://doi.org/10.1109/ICRA57385.2026.11696649)
