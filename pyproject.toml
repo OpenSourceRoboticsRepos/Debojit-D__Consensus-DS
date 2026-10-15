@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "consensus-ds"
+version = "0.0.0"
+description = "Consensus-driven dynamical systems control for dual-arm handover (ICRA 2026)"
+requires-python = ">=3.8"
+dependencies = ["numpy"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["consensus_ds*"]

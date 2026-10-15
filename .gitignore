@@ -1,0 +1,27 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code and other IDE settings
+.vscode/
+.idea/
+
+# Backup and temporary files
+*~
+*.swp
+
+# Ignore test and debug artifacts
+test_codes/
+scripts/__pycache__/
+
+# Python packaging outputs
+build/
+dist/
+*.egg-info/
+
+# Internal implementation notes (kept locally, not published)
+docs/IMPLEMENTATION_NOTES.md
